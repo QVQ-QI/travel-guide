@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240" role="img" aria-label="湖泊倒影风景插画">
+  <defs>
+    <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe6e4"/><stop offset="1" stop-color="#eef5f2"/></linearGradient>
+    <linearGradient id="water2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4f9387"/><stop offset="1" stop-color="#2f6d68"/></linearGradient>
+  </defs>
+  <rect width="400" height="240" fill="url(#sky2)"/>
+  <circle cx="96" cy="66" r="26" fill="#f7d7a0"/>
+  <path d="M0 140 L90 92 L170 138 L250 86 L340 140 L400 112 L400 168 L0 168Z" fill="#6fa79b"/>
+  <rect y="168" width="400" height="72" fill="url(#water2)"/>
+  <g opacity="0.28" fill="#f4faf7">
+    <rect x="70" y="180" width="52" height="3" rx="1.5"/><rect x="80" y="192" width="34" height="3" rx="1.5"/>
+    <rect x="228" y="186" width="44" height="3" rx="1.5"/><rect x="236" y="200" width="30" height="3" rx="1.5"/>
+  </g>
+  <path d="M0 168 Q100 160 200 168 T400 166" stroke="#eef5f2" stroke-width="2" fill="none" opacity="0.6"/>
+</svg>

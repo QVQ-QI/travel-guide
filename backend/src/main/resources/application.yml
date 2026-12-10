@@ -1,0 +1,47 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: travel-guide
+  datasource:
+    url: jdbc:mysql://localhost:3306/travel_guide?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
+    username: root
+    password: 123456
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 2
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 20MB
+
+mybatis-plus:
+  configuration:
+    # 用 slf4j 而非 stdout：StdOutImpl 无视日志级别，SQL 无条件直写控制台，
+    # 定时任务每分钟扫一次订单就会把启动日志冲掉，看着像卡死。
+    # 需要看完整 SQL 时，把下方 logging.level.com.lzq.travel.mapper 调成 debug。
+    log-impl: org.apache.ibatis.logging.slf4j.Slf4jImpl
+  global-config:
+    db-config:
+      id-type: auto
+  mapper-locations: classpath*:/mapper/**/*.xml
+
+app:
+  jwt:
+    secret: travel-guide-secret-key-2026-lzq-sunl-ltl-secret-key-must-be-long
+    expiration: 86400000
+  upload:
+    # 相对路径：以「后端启动时的工作目录」为基准，默认即 backend/uploads
+    # 不要写成 D:/... 这样的绝对路径，换一台电脑就会上传失败
+    dir: ./uploads/
+  captcha:
+    enabled: true
+
+logging:
+  level:
+    com.lzq.travel: info
+    # 排障想看 SQL 时改成 debug，会打印 Preparing / Parameters / Result 三段
+    com.lzq.travel.mapper: info
+    org.springframework.web: warn

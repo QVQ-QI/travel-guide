@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240" role="img" aria-label="海岸落日风景插画">
+  <defs>
+    <linearGradient id="sky4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7d9b0"/><stop offset="1" stop-color="#fbead6"/></linearGradient>
+    <linearGradient id="sea4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a8794"/><stop offset="1" stop-color="#2b5f6e"/></linearGradient>
+  </defs>
+  <rect width="400" height="240" fill="url(#sky4)"/>
+  <circle cx="200" cy="118" r="42" fill="#e88a52"/>
+  <rect y="150" width="400" height="90" fill="url(#sea4)"/>
+  <g fill="#fde6c4" opacity="0.55">
+    <rect x="176" y="158" width="48" height="4" rx="2"/><rect x="168" y="172" width="64" height="4" rx="2"/>
+    <rect x="180" y="188" width="40" height="4" rx="2"/><rect x="160" y="206" width="80" height="4" rx="2"/>
+  </g>
+  <path d="M0 152 Q100 148 200 152 T400 150" stroke="#fff" stroke-width="2" fill="none" opacity="0.5"/>
+  <g stroke="#3a6b76" stroke-width="2" fill="none" opacity="0.75"><path d="M56 66 q8 -7 16 0 q8 -7 16 0"/><path d="M312 84 q6 -5 12 0 q6 -5 12 0"/></g>
+</svg>

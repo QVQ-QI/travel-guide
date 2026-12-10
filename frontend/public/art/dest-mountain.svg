@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240" role="img" aria-label="山峦风景插画">
+  <defs>
+    <linearGradient id="s1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe0d0"/><stop offset="1" stop-color="#e8f2ec"/></linearGradient>
+    <linearGradient id="m1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a8f70"/><stop offset="1" stop-color="#2c6a50"/></linearGradient>
+  </defs>
+  <rect width="400" height="240" fill="url(#s1)"/>
+  <circle cx="312" cy="62" r="30" fill="#f6c98a" opacity="0.9"/>
+  <path d="M0 156 L80 78 L150 140 L232 66 L320 150 L400 96 L400 240 L0 240Z" fill="#8dbfa4"/>
+  <path d="M0 190 L96 118 L182 178 L268 120 L360 186 L400 158 L400 240 L0 240Z" fill="url(#m1)"/>
+  <path d="M0 214 Q100 202 200 216 T400 212 L400 240 L0 240Z" fill="#1c513d" opacity="0.85"/>
+  <g stroke="#1c513d" stroke-width="2" fill="none" opacity="0.8"><path d="M60 60 q7 -6 14 0 q7 -6 14 0"/><path d="M104 44 q5 -4 10 0 q5 -4 10 0"/></g>
+</svg>

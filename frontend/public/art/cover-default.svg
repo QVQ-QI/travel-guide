@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="默认攻略封面风景插画">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5a9c7d"/><stop offset="1" stop-color="#2e7d5b"/></linearGradient>
+    <linearGradient id="fg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#245f49"/><stop offset="1" stop-color="#173f30"/></linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <circle cx="500" cy="86" r="40" fill="#f6cf95" opacity="0.92"/>
+  <path d="M0 250 L110 150 L200 224 L320 118 L430 226 L540 150 L640 232 L640 360 L0 360Z" fill="#4a8a6b"/>
+  <path d="M0 296 L130 210 L250 286 L370 200 L500 292 L640 214 L640 360 L0 360Z" fill="url(#fg)"/>
+  <g stroke="#eaf3ee" stroke-width="2.4" fill="none" opacity="0.85">
+    <path d="M96 74 q9 -8 18 0 q9 -8 18 0"/>
+    <path d="M150 52 q7 -6 14 0 q7 -6 14 0"/>
+    <path d="M62 104 q6 -5 12 0 q6 -5 12 0"/>
+  </g>
+</svg>

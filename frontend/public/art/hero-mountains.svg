@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" width="760" height="520" role="img" aria-label="日出时分的层叠山峦与飞鸟插画">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6D9B0"/>
+      <stop offset="45%" stop-color="#F3E4CE"/>
+      <stop offset="100%" stop-color="#DCEBE0"/>
+    </linearGradient>
+    <linearGradient id="sunGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6B17A" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#E88A4E" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#E06B3A" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="sunCore" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBD9A8"/>
+      <stop offset="100%" stop-color="#E8873F"/>
+    </linearGradient>
+    <linearGradient id="ridgeFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8CC1A6"/>
+      <stop offset="100%" stop-color="#6BA88A"/>
+    </linearGradient>
+    <linearGradient id="ridgeMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4A8F70"/>
+      <stop offset="100%" stop-color="#2F7457"/>
+    </linearGradient>
+    <linearGradient id="ridgeNear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#215C46"/>
+      <stop offset="100%" stop-color="#123F31"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 天空 -->
+  <rect width="760" height="520" fill="url(#sky)"/>
+
+  <!-- 太阳光晕与本体 -->
+  <ellipse cx="392" cy="212" rx="180" ry="180" fill="url(#sunGlow)"/>
+  <circle cx="392" cy="214" r="66" fill="url(#sunCore)"/>
+
+  <!-- 飞鸟 -->
+  <g stroke="#4A6B5A" stroke-width="2.6" fill="none" stroke-linecap="round" opacity="0.8">
+    <path d="M150 132 q9 -8 18 0 q9 -8 18 0"/>
+    <path d="M214 96 q7 -6 14 0 q7 -6 14 0"/>
+    <path d="M104 176 q6 -5 12 0 q6 -5 12 0"/>
+    <path d="M600 150 q6 -5 12 0 q6 -5 12 0"/>
+  </g>
+
+  <!-- 云 -->
+  <g fill="#FFFFFF" opacity="0.5">
+    <ellipse cx="130" cy="200" rx="52" ry="10"/>
+    <ellipse cx="560" cy="110" rx="44" ry="8"/>
+  </g>
+
+  <!-- 远山 -->
+  <path d="M0 330 L96 236 L168 292 L268 188 L352 268 L452 196 L548 284 L636 224 L760 322 L760 520 L0 520 Z" fill="url(#ridgeFar)"/>
+
+  <!-- 雾带 -->
+  <path d="M0 336 Q190 316 380 340 T760 334 L760 372 Q570 356 380 374 T0 368 Z" fill="#F4F7F4" opacity="0.3"/>
+
+  <!-- 中山 -->
+  <path d="M0 396 L120 306 L214 372 L330 274 L438 366 L560 292 L672 380 L760 330 L760 520 L0 520 Z" fill="url(#ridgeMid)"/>
+
+  <!-- 近山 -->
+  <path d="M0 470 L110 392 L206 446 L322 356 L430 452 L548 386 L660 458 L760 408 L760 520 L0 520 Z" fill="url(#ridgeNear)"/>
+
+  <!-- 近山松树剪影 -->
+  <g fill="#0D3127">
+    <path d="M322 362 l10 30 l-6 -2 l8 22 l-9 -3 l7 18 h-22 l7 -18 l-9 3 l8 -22 l-6 2 z"/>
+    <path d="M430 458 l8 24 l-5 -2 l7 18 l-8 -3 l6 15 h-18 l6 -15 l-8 3 l7 -18 l-5 2 z"/>
+    <path d="M110 398 l8 24 l-5 -2 l7 18 l-8 -3 l6 15 h-18 l6 -15 l-8 3 l7 -18 l-5 2 z"/>
+  </g>
+</svg>

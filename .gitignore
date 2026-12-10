@@ -1,0 +1,37 @@
+# ---------- 依赖与构建产物 ----------
+node_modules/
+target/
+dist/
+*.jar
+*.war
+
+# ---------- 日志 ----------
+*.log
+logs/
+
+# ---------- 工具与缓存 ----------
+.workbuddy/
+.vscode/
+.idea/
+*.iml
+.notes/
+.DS_Store
+Thumbs.db
+
+# ---------- 特殊设备文件目录（无法被 git 索引） ----------
+idea-system/
+idea-system-bak/
+
+# ---------- 毕业设计产出（不属于项目源码） ----------
+output/
+
+# ---------- 临时文件 ----------
+*.tmp
+*.bak
+_pg*.png
+gen_figs.cjs
+shot_all.cjs
+shot_tests.cjs
+
+# ---------- 运行时上传目录 ----------
+backend/uploads/
